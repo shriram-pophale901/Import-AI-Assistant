@@ -1,0 +1,61 @@
+{
+  "scheme": "Compulsory Registration Scheme (CRS)",
+  "authority": "Bureau of Indian Standards (BIS) & Ministry of Electronics and Information Technology (MeitY)",
+  "orders": [
+    "Electronics and Information Technology Goods (Requirement for Compulsory Registration) Order, 2012",
+    "Electronics and Information Technology Goods Order, 2021",
+    "Solar Photovoltaics, Systems, Devices and Components Goods (Requirements for Compulsory Registration) Order"
+  ],
+  "mandated_products": [
+    {
+      "product_category": "Uninterruptible Power Systems (UPS) / Inverters <= 10kVA",
+      "indian_standard": "IS 16242 (Part 1):2014",
+      "international_alignment": "IEC 62040-1:2008",
+      "hsn_headings": ["85044090", "85044010"],
+      "phase": "Phase 2",
+      "enforcement_status": "Active / Mandatory",
+      "key_compliance_requirements": [
+        "Factory audit is not required; sample type testing at BIS-recognized lab in India.",
+        "Local Indian Representative (AIR) required for foreign manufacturers.",
+        "BIS Standard Mark (CRS Logo with R-XXXXXXX registration number) required on product rating plate and packaging.",
+        "Customs ports enforce CCR (Compulsory Compliance Requirement) checks at Bill of Entry assessment."
+      ]
+    },
+    {
+      "product_category": "Secondary Cells and Batteries containing Alkaline or other non-acid electrolytes (Lithium-ion cells / battery packs)",
+      "indian_standard": "IS 16046 (Part 2):2018",
+      "international_alignment": "IEC 62133-2:2017",
+      "hsn_headings": ["85076000", "85044090"],
+      "phase": "Phase 2",
+      "enforcement_status": "Active / Mandatory",
+      "key_compliance_requirements": [
+        "Covers both standalone lithium cells and assembled battery packs.",
+        "Mandatory for portable applications.",
+        "Must be accompanied by UN 38.3 transport safety report for customs air/sea clearance."
+      ]
+    },
+    {
+      "product_category": "Information Technology Equipment (Routers, Switches, Modems, Laptops, Servers)",
+      "indian_standard": "IS 13252 (Part 1):2010",
+      "international_alignment": "IEC 60950-1:2005",
+      "hsn_headings": ["85176290"],
+      "phase": "Phase 1",
+      "enforcement_status": "Active / Mandatory",
+      "key_compliance_requirements": [
+        "Safety compliance for IT equipment.",
+        "Must be paired with TEC MTCTE approval if connecting to public telecom/data network."
+      ]
+    },
+    {
+      "product_category": "Power Adaptors for IT Equipment",
+      "indian_standard": "IS 13252 (Part 1):2010",
+      "international_alignment": "IEC 60950-1:2005",
+      "hsn_headings": ["85044030"],
+      "phase": "Phase 1",
+      "enforcement_status": "Active / Mandatory",
+      "key_compliance_requirements": [
+        "Mandatory registration for all external plug-in AC-DC adapters."
+      ]
+    }
+  ]
+}

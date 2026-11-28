@@ -1,0 +1,344 @@
+{
+  "version": "2024.1",
+  "jurisdiction": "India",
+  "authorities": ["CBIC", "DGFT", "ICEGATE", "BIS", "MeitY", "DoT"],
+  "effective_date": "2024-02-01",
+  "chapter": "85",
+  "chapter_title": "Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",
+  "tariff_records": [
+    {
+      "hsn_code": "85044090",
+      "formatted_hsn": "8504.40.90",
+      "heading": "8504",
+      "subheading": "8504.40",
+      "description": "Electrical static converters - Other (including Uninterruptible Power Supply (UPS) systems of rating not exceeding 1.5 kVA, DC Mini UPS, switch-mode power supplies (SMPS))",
+      "keywords": [
+        "mini ups", "ups", "uninterruptible power supply", "router power backup", 
+        "dc ups", "static converter", "power backup", "12v backup", "inverter converter"
+      ],
+      "tariff_rates": {
+        "bcd_standard": 10.0,
+        "sws_rate": 10.0,
+        "effective_sws": 1.0,
+        "igst": 18.0,
+        "effective_composite_duty": 30.98,
+        "duty_calculation_note": "Effective Duty = BCD (10%) + SWS (10% of BCD = 1%) + IGST (18% on Assessable Value + BCD + SWS) = 11% + 19.98% = 30.98%."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import is permitted freely without DGFT license subject to compliance with mandatory quality control orders (BIS CRS)."
+      },
+      "regulatory_compliance": {
+        "bis_required": true,
+        "bis_order": "Electronics and Information Technology Goods (Requirement for Compulsory Registration) Order, 2021",
+        "applicable_standards": [
+          {
+            "standard_number": "IS 16242 (Part 1):2014 / IEC 62040-1:2008",
+            "title": "Uninterruptible Power Systems (UPS) Part 1: General and Safety Requirements for UPS",
+            "regulatory_body": "Bureau of Indian Standards (BIS)",
+            "mandatory_action": "Valid BIS R-Number (Registration Number) and Standard Mark must be embossed on product rating label and primary packaging."
+          },
+          {
+            "standard_number": "IS 16046 (Part 2):2018 / IEC 62133-2:2017",
+            "title": "Secondary Cells and Batteries Containing Alkaline or Other Non-Acid Electrolytes (Lithium Systems)",
+            "regulatory_body": "BIS",
+            "mandatory_action": "Integrated internal lithium-ion battery cells must carry independent BIS CRS registration."
+          }
+        ],
+        "wpc_eta_required": false,
+        "wpc_note": "Not applicable if device contains no wireless RF (Wi-Fi, Bluetooth, Cellular) transmitter.",
+        "epr_applicable": true,
+        "epr_legislation": "E-Waste (Management) Rules, 2022 & Battery Waste Management Rules, 2022 (CPCB Registration required for importer)."
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1 & Rule 3(b)",
+        "explanation": "Heading 8504 specifically provides for 'electrical static converters'. A Mini UPS converts input AC/DC power, maintains a floating charge on an internal lithium battery, and statically converts energy to deliver stabilized 9V/12V DC power upon mains outage. Under GRI Rule 3(b), composite goods consisting of different components (converter circuit + internal battery) shall be classified as if they consisted of the component which gives them their essential character. The essential character is the power supply/conversion function, not standalone energy storage."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry (Form I - Electronic filing via ICEGATE)",
+        "Commercial Invoice with itemized unit values, serial numbers, and incoterms",
+        "Airway Bill (AWB) or Bill of Lading (BL)",
+        "Packing List with gross/net weights and carton marks",
+        "Preferential / Non-Preferential Certificate of Origin (COO)",
+        "BIS CRS Registration Certificate (valid R-Number) under IS 16242 (Part 1)",
+        "UN 38.3 Lithium Battery Safety Transport Test Summary (for integrated Li-ion cells)",
+        "Manufacturer Technical Specification Sheet & Circuit Block Diagram",
+        "EPR Registration Certificate from Central Pollution Control Board (CPCB)"
+      ],
+      "verification_guide": {
+        "primary_source": "CBIC Customs Tariff Schedule Chapter 85 & DGFT ITC-HS 2023",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "1. Navigate to ICEGATE Trade Guide on Imports (TGI).",
+          "2. Enter 8-digit ITC-HS Code '85044090' and Country of Export.",
+          "3. Verify current BCD notification (Notification No. 50/2017-Customs as amended).",
+          "4. Verify Compulsory Compliance Requirements (CCR) window for active BIS notifications.",
+          "5. Confirm whether manufacturer's BIS R-number is active on the BIS portal (www.crsbis.in)."
+        ]
+      }
+    },
+    {
+      "hsn_code": "85044010",
+      "formatted_hsn": "8504.40.10",
+      "heading": "8504",
+      "subheading": "8504.40",
+      "description": "Electrical static converters - Electric inverters (pure sine wave, modified sine wave inverters for domestic and industrial backup)",
+      "keywords": ["inverter", "electric inverter", "dc to ac converter", "power inverter"],
+      "tariff_rates": {
+        "bcd_standard": 20.0,
+        "sws_rate": 10.0,
+        "effective_sws": 2.0,
+        "igst": 18.0,
+        "effective_composite_duty": 43.96,
+        "duty_calculation_note": "Effective Duty = BCD (20%) + SWS (2%) + IGST (18% on 122) = 43.96%. Inverters attract 20% BCD under recent Phased Manufacturing Programme (PMP) updates."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import subject to mandatory BIS CRS registration."
+      },
+      "regulatory_compliance": {
+        "bis_required": true,
+        "bis_order": "Electronics and IT Goods CRS Order",
+        "applicable_standards": [
+          {
+            "standard_number": "IS 16221 (Part 2):2015 / IEC 62109-2:2011",
+            "title": "Safety of Power Converters for use in Photovoltaic Power Systems / Inverters",
+            "regulatory_body": "BIS",
+            "mandatory_action": "Valid BIS registration required."
+          }
+        ],
+        "wpc_eta_required": false,
+        "epr_applicable": true,
+        "epr_legislation": "E-Waste (Management) Rules, 2022"
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1",
+        "explanation": "Heading 8504.40.10 covers dedicated inverters converting DC to AC. Not suitable for DC-to-DC Mini UPS systems which output low voltage DC."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry", "Commercial Invoice", "Airway Bill / BL", "Packing List", "Certificate of Origin",
+        "BIS CRS Registration Certificate under IS 16221", "E-Waste EPR Registration"
+      ],
+      "verification_guide": {
+        "primary_source": "CBIC Customs Tariff Schedule Chapter 85",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "Check ICEGATE TGI for 85044010 to confirm current BCD tariff rate and PMP notifications."
+        ]
+      }
+    },
+    {
+      "hsn_code": "85076000",
+      "formatted_hsn": "8507.60.00",
+      "heading": "8507",
+      "subheading": "8507.60",
+      "description": "Electric accumulators, including separators therefor, whether or not rectangular (including square) - Lithium-ion (cells, battery packs, power banks)",
+      "keywords": [
+        "lithium battery", "li-ion pack", "18650 battery", "accumulator", 
+        "lithium-ion cell", "power bank", "rechargeable battery"
+      ],
+      "tariff_rates": {
+        "bcd_standard": 15.0,
+        "sws_rate": 10.0,
+        "effective_sws": 1.5,
+        "igst": 18.0,
+        "effective_composite_duty": 37.47,
+        "duty_calculation_note": "Effective Duty = BCD (15%) + SWS (1.5%) + IGST (18% on 116.5) = 37.47%. BCD varies between 10% and 20% depending on cell vs. assembled battery pack and end-use."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import permitted subject to strict compliance with BIS compulsory registration and environmental safety guidelines."
+      },
+      "regulatory_compliance": {
+        "bis_required": true,
+        "bis_order": "Compulsory Registration Scheme for Secondary Cells / Batteries",
+        "applicable_standards": [
+          {
+            "standard_number": "IS 16046 (Part 2):2018 / IEC 62133-2:2017",
+            "title": "Secondary Cells and Batteries containing Alkaline or other non-acid electrolytes - Portable lithium systems",
+            "regulatory_body": "BIS",
+            "mandatory_action": "Factory must be BIS registered with valid R-number. Sample testing on each consignment port-clearance."
+          }
+        ],
+        "wpc_eta_required": false,
+        "epr_applicable": true,
+        "epr_legislation": "Battery Waste Management Rules, 2022 (Mandatory Extended Producer Responsibility registration on CPCB portal prior to clearance)."
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1 & Note 8 to Chapter 85",
+        "explanation": "Heading 8507 covers accumulators whose primary function is electrochemical electrical energy storage. If imported as bare cells or standalone replacement battery packs, 8507.60.00 applies. If integrated within a Mini UPS containing active voltage regulators and auto-cut circuits, heading 8504 takes precedence under GRI 3(b)."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry", "Commercial Invoice", "Airway Bill / BL", "Packing List", "Certificate of Origin",
+        "BIS CRS Registration Certificate (IS 16046 Part 2)",
+        "UN 38.3 Lithium Battery Safety Test Report (Altitude, Thermal, Vibration, Shock, External Short Circuit, Crush, Overcharge, Forced Discharge)",
+        "Material Safety Data Sheet (MSDS) / Safety Data Sheet (SDS)",
+        "CPCB Battery Waste Management EPR Registration Number"
+      ],
+      "verification_guide": {
+        "primary_source": "DGFT Notification No. 19/2015-2020 & CBIC Circular No. 30/2020-Customs",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "1. Query ICEGATE CCR for 85076000.",
+          "2. Verify UN 38.3 compliance report validity from ISO/IEC 17025 accredited laboratory.",
+          "3. Verify EPR authorization on CPCB EPR portal."
+        ]
+      }
+    },
+    {
+      "hsn_code": "85176290",
+      "formatted_hsn": "8517.62.90",
+      "heading": "8517",
+      "subheading": "8517.62",
+      "description": "Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus - Other (WiFi Routers, Optical Network Terminals (ONT), Ethernet Switches, Modems)",
+      "keywords": ["wifi router", "router", "network switch", "ont", "gpon modem", "access point", "telecom equipment"],
+      "tariff_rates": {
+        "bcd_standard": 20.0,
+        "sws_rate": 10.0,
+        "effective_sws": 2.0,
+        "igst": 18.0,
+        "effective_composite_duty": 43.96,
+        "duty_calculation_note": "Effective Duty = BCD (20%) + SWS (2%) + IGST (18% on 122) = 43.96%. Tariff notification 57/2017-Customs prescribes 20% BCD on telecom switching and routing equipment."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import subject to MTCTE certification by Telecommunication Engineering Centre (TEC) and WPC ETA for wireless models."
+      },
+      "regulatory_compliance": {
+        "bis_required": true,
+        "bis_order": "MeitY CRO 2021",
+        "applicable_standards": [
+          {
+            "standard_number": "IS 13252 (Part 1):2010 / IEC 60950-1:2005",
+            "title": "Information Technology Equipment - Safety",
+            "regulatory_body": "BIS",
+            "mandatory_action": "Valid BIS R-number required."
+          }
+        ],
+        "wpc_eta_required": true,
+        "wpc_note": "Wireless Planning and Coordination (WPC) Equipment Type Approval (ETA) mandatory for Wi-Fi 2.4 GHz / 5 GHz / 6 GHz interfaces under import licensing.",
+        "mtcte_required": true,
+        "mtcte_note": "Mandatory Testing and Certification of Telecommunication Equipment under Indian Telegraph (Amendment) Rules, 2017.",
+        "epr_applicable": true,
+        "epr_legislation": "E-Waste (Management) Rules, 2022"
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1",
+        "explanation": "Heading 8517 explicitly covers apparatus for transmission, conversion, and reception of data, including routing and switching devices."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry", "Commercial Invoice", "Airway Bill / BL", "Packing List", "Certificate of Origin",
+        "BIS CRS Registration Certificate (IS 13252 Part 1)",
+        "WPC ETA (Equipment Type Approval) Certificate or Import License",
+        "TEC MTCTE Certificate",
+        "CPCB E-Waste EPR Authorization"
+      ],
+      "verification_guide": {
+        "primary_source": "Department of Telecommunications (DoT) & CBIC Notification 57/2017-Customs",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "1. Check ICEGATE TGI for 85176290.",
+          "2. Check Saral Sanchar portal for WPC ETA status.",
+          "3. Verify MTCTE compliance on TEC portal."
+        ]
+      }
+    },
+    {
+      "hsn_code": "85044030",
+      "formatted_hsn": "8504.40.30",
+      "heading": "8504",
+      "subheading": "8504.40",
+      "description": "Electrical static converters - Battery chargers (AC to DC wall adapters, desktop chargers for electronics)",
+      "keywords": ["battery charger", "power adapter", "ac dc adapter", "charger", "wall adapter", "12v adapter"],
+      "tariff_rates": {
+        "bcd_standard": 15.0,
+        "sws_rate": 10.0,
+        "effective_sws": 1.5,
+        "igst": 18.0,
+        "effective_composite_duty": 37.47,
+        "duty_calculation_note": "Effective Duty = BCD (15%) + SWS (1.5%) + IGST (18% on 116.5) = 37.47%. Standard power adapters attract 15-20% BCD depending on whether for mobile phones or general IT goods."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import subject to mandatory BIS CRS registration."
+      },
+      "regulatory_compliance": {
+        "bis_required": true,
+        "bis_order": "MeitY CRO 2021",
+        "applicable_standards": [
+          {
+            "standard_number": "IS 13252 (Part 1):2010",
+            "title": "Power Adaptors for IT Equipment",
+            "regulatory_body": "BIS",
+            "mandatory_action": "Valid BIS R-number."
+          }
+        ],
+        "wpc_eta_required": false,
+        "epr_applicable": true,
+        "epr_legislation": "E-Waste (Management) Rules, 2022"
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1",
+        "explanation": "Dedicated static converters whose sole purpose is to convert AC mains to DC for charging an external battery without holding an internal battery reserve."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry", "Commercial Invoice", "Airway Bill / BL", "Packing List", "Certificate of Origin",
+        "BIS CRS Registration Certificate (IS 13252 Part 1)", "CPCB E-Waste EPR"
+      ],
+      "verification_guide": {
+        "primary_source": "CBIC Customs Tariff Schedule Chapter 85",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "Verify BCD notification on ICEGATE TGI and test report compliance with IS 13252."
+        ]
+      }
+    },
+    {
+      "hsn_code": "85444299",
+      "formatted_hsn": "8544.42.99",
+      "heading": "8544",
+      "subheading": "8544.42",
+      "description": "Insulated wire, cable and other electric conductors - Fitted with connectors - For a voltage not exceeding 1,000 V - Other (DC barrel patch cables, splitter cables, power interconnection leads)",
+      "keywords": ["dc cable", "splitter cable", "barrel jack connector", "power cord", "connector cable"],
+      "tariff_rates": {
+        "bcd_standard": 10.0,
+        "sws_rate": 10.0,
+        "effective_sws": 1.0,
+        "igst": 18.0,
+        "effective_composite_duty": 30.98,
+        "duty_calculation_note": "Effective Duty = BCD (10%) + SWS (1%) + IGST (18% on 111) = 30.98%."
+      },
+      "dgft_policy": {
+        "policy_status": "Free",
+        "policy_conditions": "Import permitted freely under Open General Licence (OGL)."
+      },
+      "regulatory_compliance": {
+        "bis_required": false,
+        "bis_order": "Low voltage DC interconnects under 50V fitted with molded connectors are generally exempt from mandatory BIS cable standards unless specified.",
+        "applicable_standards": [],
+        "wpc_eta_required": false,
+        "epr_applicable": false
+      },
+      "gri_classification_rationale": {
+        "applicable_rule": "GRI Rule 1",
+        "explanation": "Heading 8544 explicitly covers insulated conductors fitted with connectors."
+      },
+      "pre_import_document_checklist": [
+        "Bill of Entry", "Commercial Invoice", "Airway Bill / BL", "Packing List", "Certificate of Origin"
+      ],
+      "verification_guide": {
+        "primary_source": "CBIC Customs Tariff Schedule Chapter 85",
+        "icegate_tgi_url": "https://www.icegate.gov.in/TradeGuide/TradeGuide_index.html",
+        "dgft_import_policy_url": "https://www.dgft.gov.in/CP/?opt=itc-hs",
+        "step_by_step_verification": [
+          "Check voltage rating specifications on invoice and datasheet to ensure below 1000V."
+        ]
+      }
+    }
+  ]
+}
